@@ -1,10 +1,10 @@
-Welcome to the Fix-NGINX-502-Bad-Gateway-Error wiki!
+## Welcome to the Fix-NGINX-502-Bad-Gateway-Error wiki!
 
 If you have configured NGINX as reverse/forward proxy and you're getting the following error:
 
-502 Bad Gateway
-----------------
-nginx (version)
+## 502 Bad Gateway
+## ----------------
+## nginx (version)
 
 ## Troubleshooting:
 
